@@ -4,14 +4,14 @@
 
 https://ja.nuxtjs.org/
 
-Vue.jsのフレームワーク
+Vue.jsのフレームワーク   
 SPAモードを利用しています
 
 ## vuex
 
 https://vuex.vuejs.org/ja/
 
-通常のmethodsとactionやmutationを区別するため
+通常のmethodsとactionやmutationを区別するため   
 upperCaseを使用しています
 
 ```
@@ -76,7 +76,7 @@ https://www.chartjs.org/
 
 ## 命名ルール
 
-変数名などにローマ字を利用する場合は
+変数名などにローマ字を利用する場合は   
 外務省ヘボン式を利用します
 
 https://tools.m-bsys.com/original_tooles/romaji.php
